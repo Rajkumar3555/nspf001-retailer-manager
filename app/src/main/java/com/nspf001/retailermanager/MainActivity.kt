@@ -64,7 +64,7 @@ class MainActivity : Activity() {
     private fun field(hint: String): EditText = EditText(this).apply {
         this.hint = hint
         textSize = 15f
-        singleLine = true
+        setSingleLine(true)
         setPadding(dp(14), dp(10), dp(14), dp(10))
         background = android.graphics.drawable.GradientDrawable().apply {
             setColor(Color.WHITE); cornerRadius = dp(12).toFloat()
